@@ -23,5 +23,7 @@ aktuator.
 aktuator.
 1. **F10** _Liste over bygninger_ Det skal være muligt at hente en liste over bygninger der er
 tilføjet til systemet.
-1. **F11** _Liste over aktuatorer_ Det skal være muligt at hente en liste over aktuatorer
+1. **F11** _Liste over sensorer_ Det skal være muligt at hente en liste over sensorer
+associeret med en given bygning.
+1. **F12** _Liste over aktuatorer_ Det skal være muligt at hente en liste over aktuatorer
 associeret med en given bygning.
