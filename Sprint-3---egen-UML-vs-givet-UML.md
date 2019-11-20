@@ -1,0 +1,2 @@
+Vores UML diagram er meget barebones og vil umiddebart virke, men det givne UML diagram har helt klart større potentiale når det kommer til udvidelse af programmet. Det komme så på bekostning af flere elementer at holde styr på og mere opdeling i form af flere klasser, men som sagt bedre struktureret og mulig at udvide.
+Dét at alt, inklusivt bygningerne, i det givne UML diagram nedavre fra Unit er især smart, hvorimod vi kun opfattede sensorerne og actuatorer som enheder.
